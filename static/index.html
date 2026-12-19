@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#061a4a">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Motus">
+  <meta name="description" content="Motus : devinez le mot en 6 essais.">
+  <title>Motus — devine le mot</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="top">
+      <h1 class="logo" aria-label="Motus">MOTUS</h1>
+      <nav class="modes" aria-label="Mode de jeu">
+        <button class="mode" data-mode="daily" type="button">Mot du jour</button>
+        <button class="mode" data-mode="random" type="button">Partie libre</button>
+      </nav>
+      <button id="stats-btn" class="icon-btn" type="button" aria-label="Statistiques">
+        <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M4 20V10h4v10H4Zm6 0V4h4v16h-4Zm6 0v-7h4v7h-4Z"/></svg>
+      </button>
+    </header>
+
+    <p id="message" class="message" role="status" aria-live="polite"></p>
+
+    <section id="grid" class="grid" aria-label="Grille de jeu"></section>
+
+    <button id="next-btn" class="primary" type="button" hidden></button>
+
+    <section id="keyboard" class="keyboard" aria-label="Clavier"></section>
+  </main>
+
+  <dialog id="stats-dialog">
+    <form method="dialog" class="dialog-inner">
+      <h2>Statistiques</h2>
+      <div id="stats-body"></div>
+      <button class="primary" value="close">Fermer</button>
+    </form>
+  </dialog>
+
+  <script src="/app.js" type="module"></script>
+</body>
+</html>

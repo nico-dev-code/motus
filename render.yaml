@@ -1,0 +1,7 @@
+# Déploiement gratuit en un clic sur Render : https://render.com (New > Blueprint)
+services:
+  - type: web
+    name: motus
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/health
