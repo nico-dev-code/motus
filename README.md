@@ -1,6 +1,6 @@
 # Motus
 
-![CI](https://github.com/TON-PSEUDO/motus/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/nico-dev-code/motus/actions/workflows/ci.yml/badge.svg)
 
 Un jeu de mots inspiré du Motus télévisé : devine le mot de 5 lettres en 6 essais. La première lettre est donnée, et chaque proposition est évaluée lettre par lettre.
 
