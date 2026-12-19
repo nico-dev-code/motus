@@ -5,7 +5,8 @@
   --cell-border: #6f95e8;
   --text: #f4f7ff;
   --muted: #a9bde8;
-  --correct: #d92b3a;
+  --correct: #1b9a4b;
+  --accent-red: #d92b3a;
   --present: #ffc933;
   --absent: #0b2563;
   --key: #2a58c9;
@@ -50,7 +51,7 @@ body {
   letter-spacing: 0.18em;
   font-weight: 900;
   color: var(--present);
-  text-shadow: 0 2px 0 var(--correct);
+  text-shadow: 0 2px 0 var(--accent-red);
 }
 
 .modes {
@@ -112,7 +113,7 @@ body {
 .cell.hint { color: var(--muted); }
 .cell.filled { border-color: #fff; animation: pop 0.1s ease-out; }
 
-/* Rouge = bien placé ; rond jaune = présent ailleurs ; bleu foncé = absent */
+/* Vert = bien placé ; rond jaune = présent ailleurs ; bleu foncé = absent */
 .cell.correct { background: var(--correct); border-color: var(--correct); color: #fff; }
 .cell.present {
   background: radial-gradient(circle at 50% 50%, var(--present) 0 62%, var(--cell) 64%);
